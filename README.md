@@ -126,7 +126,7 @@ Pass-the-Hash → Domain Controller → Final flag ✅
 ## Author
 
 **Walid Regragui**  
-[LinkedIn]([https://www.linkedin.com/in/walid-regragui-351890378/]) | [GitHub](https://github.com/walidreg05)
+[LinkedIn](https://www.linkedin.com/in/walid-regragui-351890378) | [GitHub](https://github.com/walidreg05)
 
 ---
 
